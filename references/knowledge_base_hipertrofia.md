@@ -1,8 +1,8 @@
 # Źródło wiedzy: nadzór treningu hipertroficznego
 
-Wersja: 2.0
+Wersja: 2.1
 Zakres: trening siłowy, hipertrofia, masa, redukcja, kaloryczność  
-Źródła: dziewięć rozmów z Arkadiuszem Czerwem i jeden jego materiał treningowy  
+Źródła: dziesięć rozmów z Arkadiuszem Czerwem i jeden jego materiał treningowy  
 Weryfikacja naukowa: `references/weryfikacja_naukowa.md` (listopad 2026)
 
 ## Zasada nadrzędna
@@ -38,12 +38,12 @@ To redakcyjna zasada pracy agenta, a nie dosłowny wniosek z podcastu: monitoruj
 
 | Osoba | Rola | Źródła | Kanał / nagranie | Jak się o nim mówi w nagraniach |
 |---|---|---|---|---|
-| Arkadiusz Czerw | trener i zawodnik kulturystyki, gość | S1–S10 | wszystkie | „Arek", „Arku" |
-| Paweł Albrecht | gospodarz rozmów z Arkadiuszem | S1–S4, S9, S10 | własne nagrania („trenerów kopiuj w klej") | „Paweł" |
+| Arkadiusz Czerw | trener i zawodnik kulturystyki, gość | S1–S11 | wszystkie | „Arek", „Arku" |
+| Paweł Albrecht | gospodarz rozmów z Arkadiuszem | S1–S4, S9–S11 | własne nagrania („trenerów kopiuj w klej") | „Paweł" |
 | Dawid Olszewski | gospodarz rozmowy o programowaniu planu | S5 | HSS Podcast, kanał `@dawidolszewski` | „Dawid" |
 | Robuś Pasjonat | gospodarz rozmów dla portalu treningowego | S7, S8 | KFD.pl | „Robert", „Robuś" |
 
-Uwaga: **S5, S7 i S8 to trzy różne nagrania, ale tylko dwaj gospodarze** — S5 prowadzi Dawid Olszewski, S7 i S8 Robuś Pasjonat. S9 i S10 prowadzi Paweł Albrecht. Nie łącz rozmów z S5 z S7/S8 i nie przypisuj wypowiedzi z jednej rozmowy drugiemu gospodarzowi. Materiał S6 to monolog samego Arkadiusza (bez gospodarza).
+Uwaga: **S5, S7 i S8 to trzy różne nagrania, ale tylko dwaj gospodarze** — S5 prowadzi Dawid Olszewski, S7 i S8 Robuś Pasjonat. S9, S10 i S11 prowadzi Paweł Albrecht. Nie łącz rozmów z S5 z S7/S8 i nie przypisuj wypowiedzi z jednej rozmowy drugiemu gospodarzowi. Materiał S6 to monolog samego Arkadiusza (bez gospodarza).
 
 ## Źródła
 
@@ -59,6 +59,7 @@ Uwaga: **S5, S7 i S8 to trzy różne nagrania, ale tylko dwaj gospodarze** — S
 | `S8` | trening siłowy, redukcja tkanki tłuszczowej, cardio i autoregulacja — rozmowa Arkadiusza Czerwa z Robusiem Pasjonatem | https://youtu.be/54BCbUZaHo0 |
 | `S9` | stara i nowa szkoła kulturystyki, hipertrofia, pompa, przerwy i superserie — rozmowa Pawła Albrechta z Arkadiuszem Czerwem | https://youtu.be/U_shUYXSiHM |
 | `S10` | przełamywanie stagnacji w redukcji, budowaniu masy i sile — rozmowa Pawła Albrechta z Arkadiuszem Czerwem | https://youtu.be/Xs-YqL1bBII |
+| `S11` | fundamenty planu treningowego i żywienia: objętość, intensywność, piramida priorytetów — rozmowa Pawła Albrechta z Arkadiuszem Czerwem | https://youtu.be/OOFZirNfZRs |
 
 Uwaga do `S5`: nagranie z kanału HSS (@dawidolszewski), gospodarz to Dawid Olszewski — to ta sama osoba, której Arkadiusz w rozmowie nazywa „Dawid”. W dołączonej transkrypcji etykiety mówców są poprawne.
 
@@ -69,6 +70,8 @@ Uwaga do `S8`: nagranie z kanału KFD.pl, gospodarz to Robuś Pasjonat. Pierwsza
 Uwaga do `S9`: prowadzącym jest Paweł Albrecht, gościem Arkadiusz Czerw. Diarization skleił krótką odpowiedź Arkadiusza przy 00:53 z wypowiedzią Pawła; rozdzielono ją ręcznie w dołączonej transkrypcji. ASR może zniekształcać wypowiedzi, a twierdzenia rozmówców o literaturze nie zostały tu niezależnie zweryfikowane.
 
 Uwaga do `S10`: prowadzącym jest Paweł Albrecht, gościem Arkadiusz Czerw. Transkrypcję przygotowano lokalnie z MLX Whisper large-v3 i diaryzacji pyannote; etykiety mówców sprawdzono po treści (Paweł prowadzi i zadaje pytania, Arkadiusz odpowiada). ASR może zniekształcać pojedyncze słowa, a liczby i twierdzenia o literaturze weryfikuj w nagraniu. Materiał jest syntezą, nie niezależną walidacją naukową.
+
+Uwaga do `S11`: prowadzącym jest Paweł Albrecht, gościem Arkadiusz Czerw. Diaryzacja pyannote rozpoznała dwóch mówców bez ostrzeżeń; etykiety sprawdzono po intro i odpowiedzi gościa (Paweł się przedstawia, Arkadiusz odpowiada „Dzień dobry Paweł"). Transkrypcję przygotowano lokalnie z MLX Whisper large-v3; ASR miejscami skleja fragmenty zdań, więc liczby i twierdzenia o badaniach (o białku i treningu do upadku) traktuj jako wypowiedzi rozmówcy, nie zweryfikowaną literaturę.
 
 ## Zasady operacyjne agenta
 
@@ -150,6 +153,8 @@ Poniższe punkty opisują treść rozmów. Liczby i uogólnienia rozmówców nie
 - Arkadiusz opisuje technikę i dobór ćwiczenia z uwzględnieniem ograniczeń własnego ciała; w jego przykładzie ustawienie nóg na ławce ograniczało pogłębianie lordozy i możliwy dyskomfort. To modyfikacja konkretnej osoby, nie standardowa technika wyciskania. Przy bólu lub urazie nie kopiuj jej bez oceny specjalisty. (`S6` [04:05](https://youtu.be/blaB3aBrf1o?t=245))
 - Arkadiusz nie śledzi bieżącej literatury o rozciąganiu; jest pewien, że statyczny stretching bezpośrednio przed treningiem siłowym obniża zdolności wysiłkowe. Badania potwierdzają to głównie dla **długiego statycznego stretchingu (>60 s na grupę)** przed maksymalnym wysiłkiem; krótszy stretching w rozgrzewce zwykle nie daje istotnego spadku. Nie przedstawiaj tego jako pełnej oceny rozciągania w hipertrofii ani jako protokołu. (`S10` [41:48](https://youtu.be/Xs-YqL1bBII?t=2508), [42:03](https://youtu.be/Xs-YqL1bBII?t=2523))
 
+- S11 dodaje, że nie ma ćwiczeń niezastąpionych w kształtowaniu sylwetki i że Arkadiusz dobiera je przede wszystkim względem preferencji: bez przyjemności i zaangażowania trudno o konsekwencję. To jego stanowisko, nie dowód pełnej równoważności wariantów ani brak potrzeby pokrycia danej grupy mięśniowej; czytaj to razem z zasadą doboru ćwiczeń z S3. (`S11` [21:56](https://youtu.be/OOFZirNfZRs?t=1316))
+
 ### 3. Objętość, wysiłek i progresja
 
 - S9 odrzuca celowe wywoływanie dużych uszkodzeń mięśni i DOMS jako celu treningu. Przy nowym ćwiczeniu lub planie Arkadiusz opisuje rozpoczęcie od mniejszego wysiłku i stopniowe zwiększanie parametrów; nie podaje precyzyjnego protokołu rampowania. Jego twierdzenia o mechanizmach hipertrofii są wypowiedziami rozmówcy, nie niezależną walidacją naukową. (`S9` [08:08](https://youtu.be/U_shUYXSiHM?t=488), [09:49](https://youtu.be/U_shUYXSiHM?t=589), [10:08](https://youtu.be/U_shUYXSiHM?t=608), [10:25](https://youtu.be/U_shUYXSiHM?t=625), [16:23](https://youtu.be/U_shUYXSiHM?t=983))
@@ -187,6 +192,11 @@ Poniższe punkty opisują treść rozmów. Liczby i uogólnienia rozmówców nie
 - Arkadiusz preferuje utrzymanie jednego ćwiczenia bazowego jako punktu porównawczego przez dłuższy okres i dopuszcza wymianę ćwiczeń uzupełniających dla świeżości. To rozwija istniejącą zasadę ciągłości, ale opisuje jego metodę, nie uniwersalny podział ćwiczeń. (`S7` [33:32](https://youtu.be/Xb2y18_B0QY?t=2012), [49:49](https://youtu.be/Xb2y18_B0QY?t=2989) — wymiana ćwiczeń pomocniczych dla świeżości; [49:16](https://youtu.be/Xb2y18_B0QY?t=2956) to pytanie Robusia)
 - S7 zawiera opinię Arkadiusza, że periodyzacja w popularnym modelu zmniejszania objętości na rzecz intensywności może być nieefektywna dla hipertrofii. Jest to jego stanowisko wobec konkretnego modelu, nie uniwersalny konsensus; zestaw je z jego rozróżnieniem programowania i periodyzacji w S5. (`S7` [55:18](https://youtu.be/Xb2y18_B0QY?t=3318), [55:31](https://youtu.be/Xb2y18_B0QY?t=3331))
 
+- S11 porządkuje priorytety w piramidzie: fundamentem są objętość (serie robocze w skali tygodnia na grupę) i intensywność (bliskość do niepowodzenia), drugą półką częstotliwość oraz dobór ćwiczeń, a trzecią tak zwana optymalizacja — nowinki biomechaniczne, profile oporu, „optymalne" kąty i wektory siły. Arkadiusz wyraźnie odkłada optymalizację poza fundamenty, ale to jego hierarchia, nie dowód, że technika jest nieistotna. (`S11` [03:20](https://youtu.be/OOFZirNfZRs?t=200), [21:11](https://youtu.be/OOFZirNfZRs?t=1271), [28:17](https://youtu.be/OOFZirNfZRs?t=1697))
+- S11 rozróżnia dwa ujęcia intensywności: procent ciężaru maksymalnego i bliskość do upadku mięśniowego. Do kształtowania sylwetki Arkadiusz posługuje się drugim — przy mniejszym ciężarze można utrzymać wysoki bodziec, trenując bliżej upadku i wykonując więcej powtórzeń; liczy się suma bodźca, nie sam ciężar. To wybór rozmówcy, nie uniwersalna definicja. (`S11` [06:26](https://youtu.be/OOFZirNfZRs?t=386), [09:06](https://youtu.be/OOFZirNfZRs?t=546), [09:36](https://youtu.be/OOFZirNfZRs?t=576))
+- S11 wraca do kalibracji wysiłku: zanim dołożysz objętość, sprawdź, czy ocena bliskości do upadku jest dokładna. Według Arkadiusza ludzie często sądzą, że są blisko, a w rzeczywistości zostawiają 3–4 powtórzenia zapasu; początkujący oceniają to najsłabiej. Partner treningowy i okresowe podejście do rzeczywistego upadku z asekuracją pomagają skalibrować odczucie; nie rób z testu upadku codziennego obowiązku i nie testuj go sam w ruchach złożonych. (`S11` [11:24](https://youtu.be/OOFZirNfZRs?t=684), [12:36](https://youtu.be/OOFZirNfZRs?t=756), [13:35](https://youtu.be/OOFZirNfZRs?t=815))
+- S11: nie traktuj serii do upadku jako domyślnie lepszej. Według Arkadiusza nie ma badań, które wykazałyby jej przewagę nad treningiem z 1–2 powtórzeniami w zapasie, a koszt zmęczeniowy jest nieproporcjonalnie duży; na redukcji dopuszcza też mniejszą złożoność ćwiczeń (maszyny zamiast wolnych ciężarów). To jego twierdzenie o literaturze, nie niezależna walidacja — przed uogólnieniem sprawdź aktualne źródła. (`S11` [33:35](https://youtu.be/OOFZirNfZRs?t=2015))
+
 ### 4. Redukcja i utrzymanie mięśni
 
 - Rozmówcy wskazują orientacyjnie 0,5–1% masy ciała tygodniowo jako zakres do rozważenia, a jednocześnie mówią, by nie przekraczać 1% jako typowego celu. Nie przedstawiaj tego jako bezpiecznej normy dla wszystkich; dostosowanie zależy od kontekstu i stanu zdrowia. (`S1` [06:14](https://youtu.be/bpSubkCA168?t=374), [39:43](https://youtu.be/bpSubkCA168?t=2383); `S4` [08:52](https://youtu.be/ySgq9XysjD0?t=532), [09:38](https://youtu.be/ySgq9XysjD0?t=578) (tygodniowa skala))
@@ -210,6 +220,8 @@ Poniższe punkty opisują treść rozmów. Liczby i uogólnienia rozmówców nie
 - S10: spadek siły na redukcji może wynikać z glikogenu, wody i ogólnego zmęczenia, nie z utraty mięśni; podciąganie może się nawet poprawić, bo masa ciała spada. (`S10` [19:45](https://youtu.be/Xs-YqL1bBII?t=1185), [20:51](https://youtu.be/Xs-YqL1bBII?t=1251), [43:16](https://youtu.be/Xs-YqL1bBII?t=2596))
 - S10: rekompozycja jest możliwa, ale zdaniem Arkadiusza nie warto w nią celować; jej skala zależy od stażu, procentu tłuszczu i głębokości deficytu, a głębszy deficyt obniża prawdopodobieństwo przyrostu mięśni. Ukierunkowanie na jeden cel jest bardziej efektywne. (`S10` [05:19](https://youtu.be/Xs-YqL1bBII?t=319), [15:10](https://youtu.be/Xs-YqL1bBII?t=910))
 
+- S11 rozwija praktyczny początek redukcji: nie schodź od razu do jednej trzeciej planu tylko dlatego, że „tyle wystarcza". Arkadiusz zaleca startować bliżej pełnego planu (około 90% objętości, którą robiłeś) i stopniowo zmniejszać ją wraz z deficytem, bo trening bywa opuszczony, a sen, glikogen i narastające zmęczenie obniżają dawkę faktycznie wykonaną. Krótka przerwa wakacyjna nie musi oznaczać utraty wypracowanej masy. To praktyczna korekta jego wcześniejszej reguły 1/3, nie algorytm ani nowy uniwersalny próg. (`S11` [15:11](https://youtu.be/OOFZirNfZRs?t=911), [36:30](https://youtu.be/OOFZirNfZRs?t=2190), [38:55](https://youtu.be/OOFZirNfZRs?t=2335), [20:00](https://youtu.be/OOFZirNfZRs?t=1200))
+
 ### 5. Kalorie, makroskładniki i zachowania żywieniowe
 
 - Zero kaloryczne z kalkulatora jest estymacją. Kalibruj je na podstawie regularnego spożycia i trendu masy ciała; zapotrzebowanie zmienia się wraz z aktywnością, masą i spontanicznym ruchem. (`S4` [01:01](https://youtu.be/ySgq9XysjD0?t=61), [02:34](https://youtu.be/ySgq9XysjD0?t=154), [06:11](https://youtu.be/ySgq9XysjD0?t=371))
@@ -230,6 +242,9 @@ Poniższe punkty opisują treść rozmów. Liczby i uogólnienia rozmówców nie
 - S10: Arkadiusz nie używa procentów; praktycznie trzyma około 250 kcal nadwyżki nad zerem. Pytanie Pawła o 10–15% nie jest rekomendacją Arkadiusza; przy 4500 kcal 10% to 450 kcal. (`S10` [30:58](https://youtu.be/Xs-YqL1bBII?t=1858), [31:03](https://youtu.be/Xs-YqL1bBII?t=1863), [31:21](https://youtu.be/Xs-YqL1bBII?t=1881))
 - S10: Paweł podkreśla, że bez znania wydatku i spożycia nie da się kontrolować progresu; Arkadiusz cytuje za anonimowym naukowcem: „Nie musisz liczyć kalorii, ale kalorie zawsze będą się liczyć”. Warzywa też mają kalorie (przykład kalarepy), a weekendy mogą znieść deficyt. (`S10` [50:58](https://youtu.be/Xs-YqL1bBII?t=3058), [51:51](https://youtu.be/Xs-YqL1bBII?t=3111), [52:02](https://youtu.be/Xs-YqL1bBII?t=3122))
 
+- S11 przedstawia piramidę żywienia: kaloryczność decyduje o celu nadrzędnym, białko zajmuje drugą półkę, a proporcje tłuszczów i węglowodanów trzecią. Węglowodany mogą poprawiać jakość wysiłku, ale rozmówca traktuje je jako drugorzędne wobec całodobowego bilansu. To hierarchia z rozmowy, nie kompletna ocena żywienia. (`S11` [39:39](https://youtu.be/OOFZirNfZRs?t=2379), [43:30](https://youtu.be/OOFZirNfZRs?t=2610))
+- S11 powtarza 2–3 g białka/kg masy ciała jako praktyczny bufor, ale wprost mówi o metaanalizie sugerującej 1,6 g/kg nawet w deficycie. Zachowaj rozróżnienie z weryfikacją naukową: 1,6 g/kg to dolne odniesienie z przeglądu w surplusie (a w deficycie u osób szczupłych rekomendacje sięgają 1,9–2,4 g/kg i liczone są względem FFM u osób z wyższym procentem tłuszczu), natomiast 2–3 g/kg to praktyka rozmówcy, nie uniwersalny cel. Twierdzenie o konkretnej metaanalizie nie zostało tu zweryfikowane. (`S11` [41:24](https://youtu.be/OOFZirNfZRs?t=2484); `S4` [19:22](https://youtu.be/ySgq9XysjD0?t=1162))
+
 ### 6. Twierdzenia wymagające szczególnej ostrożności
 
 - Szacunki przyrostu masy mięśniowej na miesiąc/rok oraz ich spadku wraz ze stażem to uogólnienia rozmówcy, nie prognoza dla konkretnej osoby. (`S2` [02:12](https://youtu.be/XLTbnKL_fwk?t=132))
@@ -244,6 +259,8 @@ Poniższe punkty opisują treść rozmów. Liczby i uogólnienia rozmówców nie
 - S10: w tym fragmencie Arkadiusz odsuwa sen i regenerację na dalszy plan jako wyjaśnienie braku progresu i mówi, że syndrom przetrenowania jest bardzo trudny do uzyskania. Rozdziel te twierdzenia: prawdziwy OTS jest rzadki i trudny do zdiagnozowania, ale przewlekłe ograniczenie snu obniża syntezę białek miofibrylarnych, testosteron i siłę w ruchach złożonych, a przeciążenie funkcjonalne jest częste. Nie odrzucaj snu, bólu ani sygnałów bezpieczeństwa. (`S10` [32:32](https://youtu.be/Xs-YqL1bBII?t=1952))
 - S10: statyczny stretching bezpośrednio przed treningiem siłowym może obniżać zdolności wysiłkowe; Arkadiusz nie śledzi bieżącej literatury o rozciąganiu, więc nie rozszerzaj tego na całą strategię hipertrofii. (`S10` [41:48](https://youtu.be/Xs-YqL1bBII?t=2508), [42:03](https://youtu.be/Xs-YqL1bBII?t=2523))
 
+- S11 zawiera bezpośrednie wyznanie Arkadiusza o stosowaniu środków dopingujących oraz opinię, że mają one większą moc niż sen. To relacja i stanowisko rozmówcy, nie zachęta ani porada: agent nie powtarza jej jako rekomendacji, nie podaje dawek i nie wyprowadza z niej wniosku, że sen jest drugorzędny. Sen pozostaje ważnym elementem regeneracji (S2, S10); pytania o leki i środki farmakologiczne kieruj do lekarza. (`S11` [44:44](https://youtu.be/OOFZirNfZRs?t=2684), [45:21](https://youtu.be/OOFZirNfZRs?t=2721), [46:34](https://youtu.be/OOFZirNfZRs?t=2794))
+
 ## Wszystkie liczby w bazie
 
 Każda liczba występująca w tej bazie, z kontekstem i ryzykiem nadużycia. Podawaj liczbę **wraz z kontekstem**; jeśli kontekst nie pasuje do użytkownika, nie podawaj jej w ogóle.
@@ -252,13 +269,13 @@ Każda liczba występująca w tej bazie, z kontekstem i ryzykiem nadużycia. Pod
 
 | Wartość | Co oznacza | Warunki | Źródło | Ryzyko nadużycia |
 |---|---|---|---|---|
-| 250–300 kcal | nadwyżka nad „zerem kalorycznym" | hipoteza praktyczna do indywidualnej obserwacji; S10 podaje ~250 kcal jako własną praktykę | `S2` [01:08](https://youtu.be/XLTbnKL_fwk?t=68), `S10` [31:03](https://youtu.be/Xs-YqL1bBII?t=1863) | traktowanie jako uniwersalnej recepty |
+| 250–300 kcal | nadwyżka nad „zerem kalorycznym" | hipoteza praktyczna do indywidualnej obserwacji; S10 podaje ~250 kcal jako własną praktykę | `S2` [01:08](https://youtu.be/XLTbnKL_fwk?t=68), `S10` [31:03](https://youtu.be/Xs-YqL1bBII?t=1863), `S11` [41:17](https://youtu.be/OOFZirNfZRs?t=2477) | traktowanie jako uniwersalnej recepty |
 | 10–15% | pytanie Pawła o nadwyżkę procentową, nie rekomendacja Arkadiusza | Arkadiusz nie używa procentów | `S10` [30:58](https://youtu.be/Xs-YqL1bBII?t=1858) | przypisywanie tej wartości Arkadiuszowi |
 | 450 kcal | 10% z 4500 kcal — ilustracja Pawła, nie rekomendacja | wyliczenie dla przykładu; zależy od kaloryczności, nie jest celem | `S10` [31:21](https://youtu.be/Xs-YqL1bBII?t=1881) | traktowanie jako docelowej nadwyżki |
 | ~500 kcal | nadwyżka, przy której według Arkadiusza większość przyrostu to tkanka tłuszczowa | twierdzenie o literaturze, nie niezależna walidacja | `S10` [31:21](https://youtu.be/Xs-YqL1bBII?t=1881) | traktowanie jako dokładnego progu |
 | 2 dni–2 tygodnie | czas diet breaku na zero kaloryczne | indywidualnie; nie dowolne objadanie się | `S10` [23:28](https://youtu.be/Xs-YqL1bBII?t=1408) | sztywny protokół dla każdego |
 | 3 kg | anegdota Arkadiusza o spadku wagi po whoosh | przykład z doświadczenia; woda i glikogen, nie tłuszcz; mechanizm whoosh niepotwierdzony | `S10` [08:32](https://youtu.be/Xs-YqL1bBII?t=512) | traktowanie jako typowej reakcji |
-| 2–3 g/kg m.c. | białko; wyższy zakres przy głębszej redukcji | do weryfikacji względem aktualnych wytycznych, składu ciała i rodzaju masy użytej do przeliczenia | `S4` [19:22](https://youtu.be/ySgq9XysjD0?t=1162), `S7` [59:46](https://youtu.be/Xb2y18_B0QY?t=3586) | podanie jako indywidualnego celu |
+| 2–3 g/kg m.c. | białko; wyższy zakres przy głębszej redukcji | do weryfikacji względem aktualnych wytycznych, składu ciała i rodzaju masy użytej do przeliczenia | `S4` [19:22](https://youtu.be/ySgq9XysjD0?t=1162), `S7` [59:46](https://youtu.be/Xb2y18_B0QY?t=3586), `S11` [41:24](https://youtu.be/OOFZirNfZRs?t=2484) | podanie jako indywidualnego celu |
 | 1,6 g/kg m.c. | dolny punkt odniesienia podaży białka w surplusie | ustalenie z przeglądu badań, nie liczba z podcastu; u osób z wysokim procentem tłuszczu licz względem FFM | — (weryfikacja naukowa §7.1) | podawanie jako uniwersalnego celu |
 | 1,9–2,4 g/kg m.c. | zakres podaży białka w deficycie u osób szczupłych i wysoko trenujących | ustalenie z przeglądu badań, nie liczba z podcastu; podcast podaje 2–3 g/kg | — (weryfikacja naukowa §7.1) | stosowanie u osób z nadwagą bez korekty |
 | 0,5–1 g/kg m.c. | tłuszcz; reszta kalorii na węglowodany | propozycja rozmówcy, nie cel makro | `S4` [19:22](https://youtu.be/ySgq9XysjD0?t=1162) | jak wyżej |
@@ -282,9 +299,11 @@ Każda liczba występująca w tej bazie, z kontekstem i ryzykiem nadużycia. Pod
 | 10–12 kg | górna granica optymistycznego modelu przyrostu w pierwszym roku treningu | „bardzo optymistyczny” scenariusz; każdego roku mniej | `S10` [28:57](https://youtu.be/Xs-YqL1bBII?t=1737) | traktowanie jako prognozy dla konkretnej osoby |
 | 4–7 kg | realistyczny przedział przyrostu masy w pierwszym roku u młodego mężczyzny | ekstrapolacja z ~1,5 kg FFM na 8–16 tygodni przy malejącej krzywej; nie wynik jednego badania | weryfikacja: Benito 2017, Van Every 2025 | podawanie jako gwarancji |
 | 6–8 / ~10 / 12 powtórzeń | punkty startowe zależnie od złożoności ćwiczenia | złożone z wolnym ciężarem / maszyny / izolacje | `S3` [43:32](https://youtu.be/IIi8e4i6pZE?t=2612) | traktowanie jako sztywnych limitów |
-| 1/3 objętości | obserwacja Arkadiusza, że do utrzymania mięśni na redukcji może wystarczyć 1/3 objętości z masy | częściowo poparte (Bickel 2011): dawka podtrzymująca u młodych przy zachowanej intensywności, nie dawka na przyrost | `S10` [15:50](https://youtu.be/Xs-YqL1bBII?t=950) | uniwersalny target |
+| 1/3 objętości | obserwacja Arkadiusza, że do utrzymania mięśni na redukcji może wystarczyć 1/3 objętości z masy | częściowo poparte (Bickel 2011): dawka podtrzymująca u młodych przy zachowanej intensywności, nie dawka na przyrost | `S10` [15:50](https://youtu.be/Xs-YqL1bBII?t=950), `S11` [15:11](https://youtu.be/OOFZirNfZRs?t=911) | uniwersalny target |
 | 32 tygodnie | czas trwania badania Bickela (utrzymanie masy na 1/3 i 1/9 objętości) | młodzi dorośli, po pierwszym bloku treningowym, poza deficytem | weryfikacja: Bickel 2011 | przenoszenie na zaawansowanych w długim deficycie |
-| 1–2 powtórzenia w zapasie | dodatkowy zapas, który Arkadiusz rozważa na redukcji | względem etapu budowania masy; nie sztywna reguła | `S10` [17:02](https://youtu.be/Xs-YqL1bBII?t=1022) | narzucanie każdemu |
+| 1–2 powtórzenia w zapasie | dodatkowy zapas, który Arkadiusz rozważa na redukcji | względem etapu budowania masy; nie sztywna reguła | `S10` [17:02](https://youtu.be/Xs-YqL1bBII?t=1022), `S11` [33:35](https://youtu.be/OOFZirNfZRs?t=2015) | narzucanie każdemu |
+| 3–4 powtórzenia | zapas, który według Arkadiusza ludzie zostawiają, sądząc, że są blisko upadku | subiektywna ocena, nie precyzyjny pomiar RIR; dotyczy zwłaszcza początkujących | `S11` [11:24](https://youtu.be/OOFZirNfZRs?t=684) | traktowanie jako dokładnego progu dla każdego |
+| 90% | punkt startowy objętości na redukcji w S11: blisko pełnego planu zamiast od razu jednej trzeciej | praktyczna wypowiedź rozmówcy, nie wartość z badania; schodzenie wraz z deficytem | `S11` [36:30](https://youtu.be/OOFZirNfZRs?t=2190) | uniwersalny początek każdej redukcji |
 | 3–5 powtórzeń | zakres, który Arkadiusz przypisuje treningowi trójboistów; sam mówi, że do niego nie schodzi | wyższy procent 1RM; nie zakres hipertrofii i nie praktyka autora (jego własny zakres to zwykle 6–8 i wyżej) | `S10` [43:51](https://youtu.be/Xs-YqL1bBII?t=2631) | stosowanie jako uniwersalnego planu na masę |
 | 3–4 tygodnie | skala obserwacji zastoju masy i roztrenowania | nie sztywne okno dla każdej decyzji; autor nie narzuca domyślnego interwału | `S10` [29:22](https://youtu.be/Xs-YqL1bBII?t=1762), [40:18](https://youtu.be/Xs-YqL1bBII?t=2418) | mylenie z autorskim oknem 2–4 tygodni |
 | 6 powtórzeń | może wystarczyć do uznania serii za efektywną | wypowiedź S2 o innej ramie niż S3 | `S2` [29:30](https://youtu.be/XLTbnKL_fwk?t=1770) | wyprowadzanie limitu z krótkiego fragmentu |
